@@ -1,0 +1,16 @@
+import random
+
+question = input('What is your question?')
+
+answer = random.randint(1, 5)
+
+if answer == 1:
+    print('Never')
+elif answer == 2:
+    print('highly unlikely')
+elif answer == 3:
+    print('wont happen')
+elif answer == 4:
+    print('no')
+else:
+    print('negative')
